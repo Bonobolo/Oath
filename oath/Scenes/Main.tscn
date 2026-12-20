@@ -1,0 +1,85 @@
+[gd_scene format=3 uid="uid://cj8bkmuagbxks"]
+
+[ext_resource type="PackedScene" uid="uid://dboko254plmd0" path="res://Scenes/Player.tscn" id="1_r150o"]
+[ext_resource type="PackedScene" uid="uid://pr88h3yardki" path="res://Scenes/Enemy.tscn" id="2_idj7w"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ylco5"]
+albedo_color = Color(1.0851794, 0.6361945, 0, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hjfx7"]
+albedo_color = Color(0.012617188, 0.012617188, 0.012617188, 1)
+
+[sub_resource type="Environment" id="Environment_hjfx7"]
+ambient_light_color = Color(0.32915837, 0.3291584, 0.3291584, 1)
+reflected_light_source = 2
+
+[node name="Main" type="Node3D" unique_id=1782888549]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1469176198]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.682373, 0, 0)
+use_collision = true
+size = Vector3(100, 1, 100)
+material = SubResource("StandardMaterial3D_ylco5")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="CSGBox3D" unique_id=1246464599]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.682373, 2.9626737, -16.717499)
+use_collision = true
+size = Vector3(10, 5, 2)
+material = SubResource("StandardMaterial3D_hjfx7")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="CSGBox3D/CSGBox3D" unique_id=486275141]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 4.845018, 0.21598673, 31.49216)
+use_collision = true
+size = Vector3(10, 5, 2)
+material = SubResource("StandardMaterial3D_hjfx7")
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="CSGBox3D/CSGBox3D" unique_id=304226775]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 16.72654, -0.21897507, 15.198278)
+use_collision = true
+size = Vector3(10, 5, 2)
+material = SubResource("StandardMaterial3D_hjfx7")
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="CSGBox3D" unique_id=1533915086]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -13.563894, 2.8866138, -0.4236145)
+use_collision = true
+size = Vector3(10, 5, 2)
+material = SubResource("StandardMaterial3D_hjfx7")
+
+[node name="Player" parent="." unique_id=879312625 instance=ExtResource("1_r150o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5251198, 2.6733885, 2.9981346)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=293064422]
+transform = Transform3D(0.9549506, -0.1891129, -0.22870456, 0.29118526, 0.448359, 0.8450949, -0.05727658, -0.87361914, 0.48322755, 0, 10.997704, 0)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1601442293]
+environment = SubResource("Environment_hjfx7")
+
+[node name="Enemy" parent="." unique_id=1054859442 instance=ExtResource("2_idj7w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.861324, 1.4999962, -0.9175463)
+
+[node name="Enemy2" parent="." unique_id=1826949222 instance=ExtResource("2_idj7w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.92226, 1.4999962, 0.41491318)
+
+[node name="Enemy3" parent="." unique_id=995797660 instance=ExtResource("2_idj7w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6774673, 1.4999886, -11.306319)
+
+[node name="Enemy4" parent="." unique_id=1990470885 instance=ExtResource("2_idj7w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7219772, 1.4999981, -12.4436245)
+
+[node name="Enemy5" parent="." unique_id=1064354045 instance=ExtResource("2_idj7w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.237853, 1.4999986, -12.58152)
+
+[node name="Enemy6" parent="." unique_id=729714823 instance=ExtResource("2_idj7w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.592995, 1.499999, 0.50152874)
+
+[node name="Enemy7" parent="." unique_id=651157463 instance=ExtResource("2_idj7w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.267185, 1.499999, 0.537593)
+
+[node name="Enemy8" parent="." unique_id=1949362772 instance=ExtResource("2_idj7w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5286508, 1.499999, 11.930674)
+
+[node name="Enemy9" parent="." unique_id=1579961344 instance=ExtResource("2_idj7w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.6227045, 1.499999, 11.963186)
+
+[node name="Enemy10" parent="." unique_id=581672348 instance=ExtResource("2_idj7w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4607356, 1.499999, 11.799817)
